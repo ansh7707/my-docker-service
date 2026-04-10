@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "my-docker-service"
+  description: "sample"
+  annotations:
+    github.com/project-slug: ansh7707/my-docker-service
+    backstage.io/docker-image: "nginx:latest, node:18-alpine"
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/guest
